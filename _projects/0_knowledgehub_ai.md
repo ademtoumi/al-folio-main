@@ -1,22 +1,22 @@
 ---
 layout: page
-title: KnowledgeHub AI — Retrieval-Augmented Generation (RAG) Platform
+title: KnowledgeHub AI — Enterprise RAG Platform
 description: Flagship AI Engineering Project — RAG, Hybrid Search, Cross-Encoder Reranking & Explainable AI
 img:
-importance: 1
+importance: 2
 category: AI & Data Science
 related_publications: false
 ---
 
-Designed and developed a production-ready Retrieval-Augmented Generation (RAG) platform for intelligent document understanding and question answering. The system combines Hybrid Retrieval (FAISS + BM25), Cross-Encoder Reranking, Explainable AI (XAI), Google Gemini LLM, and a modern React interface to deliver accurate, transparent, and context-aware responses.
+Built a production-ready Retrieval-Augmented Generation (RAG) platform for document intelligence: organizations upload their technical knowledge base, ask questions in natural language, and receive grounded answers with exact source citations.
 
-## Key Features
+## Key Features & Architecture
 
-- **Retrieval-Augmented Generation (RAG):** End-to-end architecture coupling dense vector retrieval with Google Gemini LLM synthesis.
-- **Hybrid Search:** Fuses FAISS vector embeddings with BM25 keyword matching for optimal recall across technical documents.
-- **Cross-Encoder Reranking:** Re-scores retrieved candidate chunks using deep cross-encoders to ensure top relevance.
-- **Explainable AI (XAI):** Provides transparent source attribution, confidence scores, and chunk citation highlights.
-- **Production Infrastructure:** RESTful FastAPI backend, modern React + Vite dashboard, React Query state management, and containerized Docker deployment.
+- **Retrieval-Augmented Generation (RAG):** End-to-end pipeline coupling dense vector embeddings with LLM synthesis.
+- **Hybrid Search Engine:** Fuses FAISS vector search with BM25 keyword matching for optimal recall across complex technical documentation.
+- **Cross-Encoder Reranking:** Deep cross-encoder reranking stage that re-scores candidate chunks for precision relevance.
+- **Explainable AI (XAI):** Transparent source attribution, confidence scores, and chunk citation highlights for verifiable answers.
+- **Production Infrastructure:** RESTful FastAPI backend, modern React 18 + Vite frontend, 116 automated tests, and containerized Docker Compose deployment.
 
 ## Repository
 
@@ -24,4 +24,4 @@ Designed and developed a production-ready Retrieval-Augmented Generation (RAG) p
 
 ## Technologies
 
-`Python` `FastAPI` `React` `Vite` `FAISS` `BM25` `Sentence Transformers` `Cross-Encoder` `Google Gemini` `Tailwind CSS` `React Query` `Docker`
+`Python` `FastAPI` `React` `Vite` `FAISS` `BM25` `Sentence Transformers` `Cross-Encoder` `Google Gemini` `Tailwind CSS` `Docker`

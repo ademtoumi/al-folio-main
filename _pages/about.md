@@ -11,7 +11,7 @@ profile:
   image_circular: true
   more_info: >
     <p>Biskra, Algeria</p>
-    <p><a href="mailto:addz1606@gmail.com">addz1606@gmail.com</a></p>
+    <p><a href="mailto:a.toumi@esi-sba.dz">a.toumi@esi-sba.dz</a></p>
 
 selected_papers: true
 social: true
@@ -25,8 +25,8 @@ latest_posts:
   enabled: false
 ---
 
-AI &amp; Data Science Engineer trained at the Higher School of Computer Science (ESI-SBA), Algeria. My research focuses on **log-based anomaly detection**, **explainable AI (XAI)**, **computer vision**, and **natural language processing** in distributed systems, with an emphasis on reproducible experimentation, maintainable architecture, and rigorous technical documentation.
+AI &amp; Data Science Engineer specializing in designing and building complete, production-ready intelligent software systems. My engineering capability spans the full spectrum of modern artificial intelligence — deep learning, large language models, computer vision, natural language processing, real-time data engineering pipelines, and full-stack software development.
 
-My graduate work spans two theses: an engineering thesis implementing and benchmarking eleven ML and DL models for log anomaly detection across HDFS, BGL, and Spirit datasets with SHAP and LIME explainability; and a Master's thesis providing a systematic survey and comparative synthesis of log-based anomaly detection methods.
+Graduating July 2026 from the Higher School of Computer Science (ESI-SBA), Algeria, with a dual State Engineer's Degree and Master of Science in AI &amp; Data Science. My flagship graduate thesis engineered a real-time log anomaly detection pipeline using Apache Kafka, cloud inference, PostgreSQL, Streamlit, and SHAP/LIME Explainable AI (XAI), alongside a comparative benchmark of 11 machine learning and transformer architectures.
 
-I combine solid machine learning theory with practical software engineering to design, evaluate, and deploy reliable algorithms and production-ready applications.
+I focus on building production-ready intelligent systems with clean software architecture, computational efficiency, and robust data infrastructure. Open to full-time engineering opportunities across AI, Data Engineering, Data Science, and Software Development.

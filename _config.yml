@@ -7,14 +7,14 @@ first_name: Adem
 middle_name:
 last_name: Toumi
 contact_note: >
-  Feel free to reach out via email or LinkedIn for academic research collaborations or software engineering opportunities.
+  Feel free to reach out via email or LinkedIn for full-time AI, Data Science, Data Engineering, or Software Engineering opportunities.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic portfolio of Adem Toumi, AI Engineering graduate from Higher School of Computer Science (ESI-SBA), Algeria.
+  Professional portfolio of Adem Toumi — AI & Data Science Engineer covering deep learning, large language models, computer vision, NLP, data engineering, and software development.
 footer_text: >
   Designed & built by <strong>Adem Toumi</strong> &nbsp;&mdash;&nbsp; ESI-SBA, 2026
-keywords: Adem Toumi, AI Engineering, Machine Learning, Deep Learning, Log Anomaly Detection, ESI-SBA, Data Science
+keywords: Adem Toumi, AI Engineer, Machine Learning Engineer, Data Engineer, Data Science, LLMs, RAG, Computer Vision, Distributed Systems, Software Engineering, ESI-SBA
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: 🎓 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: ⚡ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://ademtoumi.github.io # the base hostname & protocol for your site
 baseurl: /al-folio-main # the subpath of your site, e.g. /blog/. Leave blank for root
