@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://ademtoumi.github.io/sitemap.xml
+Sitemap: https://ademtoumi.github.io/al-folio-main/sitemap.xml
